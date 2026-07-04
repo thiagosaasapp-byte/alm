@@ -1,0 +1,16 @@
+# Gerado automaticamente. Compatível com Netlify + Vite + React.
+[build]
+  base = ""
+  command = "npm install && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NPM_FLAGS = "--legacy-peer-deps"
+  CI = "false"
+
+# SPA fallback: qualquer rota devolve index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
